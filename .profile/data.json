@@ -1,10 +1,15 @@
 {
- "key": "af131de",
- "stars": 0,
- "contributions": 4,
- "repos": 1,
+ "key": "1051c331",
+ "stars": 1,
+ "contributions": 6,
+ "repos": 2,
  "followers": 0,
- "languages": [],
+ "languages": [
+  [
+   "Rust",
+   3280
+  ]
+ ],
  "days": [
   [
    {
@@ -82,11 +87,15 @@
   ],
   [
    {
-    "c": 0,
+    "c": 2,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -95,11 +104,20 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 1
  },
  "pins": [],
  "all": [
+  {
+   "name": "c37",
+   "url": "https://github.com/naerysrose/c37",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
   {
    "name": "naerysrose",
    "url": "https://github.com/naerysrose/naerysrose",
